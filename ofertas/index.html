@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ofertas de hoje | AchaZone</title>
+<meta name="description" content="Ofertas de casa, eletrônicos e moda escolhidas pela AchaZone, com preço e link direto para a loja.">
+<meta property="og:title" content="Ofertas de hoje | AchaZone"><meta property="og:description" content="Casa, tech e moda, com preço e link direto para a loja."><meta property="og:image" content="https://achazone.com.br/logo.png"><meta property="og:url" content="https://achazone.com.br/ofertas/"><meta property="og:type" content="website">
+<meta name="theme-color" content="#1E1053"><link rel="icon" href="../logo.png"><link rel="preconnect" href="https://cf.shopee.com.br">
+<style>
+:root{--noite:#1E1053;--roxo:#4B2BB8;--casa:#FF7DA1;--tech:#22D3EE;--moda:#B8F23A;--todas:#fff;--tinta:#241A4D;--suave:#635A8A;--fundo:#F3F0FF}
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.45 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;color:var(--tinta);background:var(--fundo)}
+.w{max-width:1160px;margin:0 auto;padding:0 16px}
+.topo{background:var(--noite) linear-gradient(160deg,var(--roxo),var(--noite) 70%);color:#fff;padding:16px 0 20px}
+.marca{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:900;font-size:20px}.marca img{width:42px;height:42px;border-radius:50%}.marca b{color:var(--moda)}
+h1{font-size:clamp(28px,6vw,40px);line-height:1.1;font-weight:900;letter-spacing:-.6px;margin-top:18px}
+.sub{color:#E4DEFF;margin-top:6px;min-height:24px}
+.barra{position:sticky;top:0;z-index:2;background:var(--noite);padding:10px 0}
+.filtros{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.filtros::-webkit-scrollbar{display:none}
+.filtros button{flex:none;min-height:44px;padding:0 18px;border-radius:22px;border:2px solid #ffffff3d;background:none;color:#fff;font-family:inherit;font-weight:700;font-size:16px;line-height:1;cursor:pointer}
+.filtros button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:var(--noite)}
+.linha{display:flex;gap:10px;margin:16px 0}
+.linha input,.linha select{min-height:46px;border:1px solid #CFC5FF;border-radius:14px;background:#fff;color:var(--tinta);font:inherit;padding:0 14px}
+.linha input{flex:1;min-width:0}.linha select{flex:none;max-width:46%}
+.convite{display:flex;align-items:center;gap:14px;background:var(--c);color:var(--noite);border-radius:18px;padding:14px 18px;text-decoration:none;margin-bottom:16px}
+.convite b{display:block;font-size:18px;line-height:1.25}.convite span{flex:1}.convite i{font-style:normal;font-weight:800;background:var(--noite);color:#fff;border-radius:14px;padding:10px 16px;white-space:nowrap}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(164px,1fr));gap:12px;list-style:none;padding:0}
+@media(min-width:760px){.grade{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}}
+.o{height:100%;display:flex;flex-direction:column;background:#fff;border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;border:1px solid #E2DBFF;transition:transform .15s}
+.foto{position:relative;aspect-ratio:1;background:#fff}.foto img{width:100%;height:100%;object-fit:contain;display:block}
+.selo{position:absolute;left:8px;top:8px;background:var(--noite);color:#fff;font-weight:800;font-size:13px;border-radius:10px;padding:4px 8px}.selo.queda{background:var(--moda);color:var(--noite)}
+.t{padding:10px 12px 14px;display:flex;flex-direction:column;flex:1}
+.nome{font-size:15px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.preco{margin-top:auto;padding-top:10px;font-weight:900;font-size:22px;letter-spacing:-.4px}.preco small{display:block;font-weight:500;font-size:13px;letter-spacing:0;color:var(--suave)}
+.visto{font-size:13px;color:var(--suave)}
+.ir{display:block;margin-top:10px;background:var(--roxo);color:#fff;text-align:center;font-weight:700;font-size:15px;border-radius:12px;padding:10px 6px}
+.o:hover{transform:translateY(-2px)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #7C5CFF;outline-offset:2px}
+.aviso{background:#fff;border-radius:18px;padding:28px 20px;text-align:center}
+.mais{display:block;margin:20px auto 0;min-height:48px;padding:0 28px;border-radius:24px;border:2px solid var(--roxo);background:none;color:var(--roxo);font-family:inherit;font-weight:700;font-size:16px;line-height:1;cursor:pointer}
+footer{margin:36px 0 32px;font-size:14px;color:var(--suave)}footer p+p{margin-top:8px}footer strong{color:var(--tinta)}footer a{color:var(--roxo)}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.o:hover{transform:none}}
+</style></head><body id="achazone-ofertas">
+<header class="topo"><div class="w"><a class="marca" href="../"><img src="../logo.png" alt="" width="42" height="42"><span>Acha<b>Zone</b></span></a>
+<h1 id="titulo">Ofertas de hoje</h1><p class="sub" id="sub" role="status">Carregando as ofertas...</p></div></header>
+<nav class="barra" aria-label="Filtrar por assunto"><div class="w filtros" id="filtros">
+<button type="button" data-g="" style="--c:var(--todas)">Todas</button><button type="button" data-g="casa" style="--c:var(--casa)">Casa</button><button type="button" data-g="tech" style="--c:var(--tech)">Tech</button><button type="button" data-g="moda" style="--c:var(--moda)">Moda</button></div></nav>
+<main class="w">
+<div class="linha"><input id="busca" type="search" placeholder="Buscar produto" aria-label="Buscar produto"><select id="ordem" aria-label="Ordenar"><option value="">Destaques</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option><option value="desconto">Maior desconto</option></select></div>
+<a class="convite" id="convite" rel="noopener" hidden><span><b></b>Grátis, no seu WhatsApp</span><i>Entrar</i></a>
+<ul class="grade" id="grade"></ul><div class="aviso" id="aviso" hidden></div><button type="button" class="mais" id="mais" hidden>Ver mais ofertas</button>
+<noscript><p class="aviso">Esta página precisa de JavaScript para mostrar as ofertas. Você também recebe tudo nos <a href="../">grupos do WhatsApp</a>.</p></noscript>
+<footer><p><strong>Publicidade:</strong> os links desta página são de afiliado. Podemos receber comissão pela sua compra, sem custo a mais para você. A venda, o pagamento e a entrega são com a loja.</p>
+<p><strong>Preços:</strong> são os vistos na data indicada em cada oferta e mudam rápido. Vale o preço da loja. O desconto é o informado por ela.</p>
+<p><strong>Cuidado com golpes:</strong> a AchaZone não chama ninguém no privado e não pede senha, código nem Pix.</p></footer>
+</main>
+<script>
+const DADOS='https://raw.githubusercontent.com/renatosorriso78/achazone/dados/ofertas.json',CONVITES={"casa":"https://chat.whatsapp.com/Gh7Zov7VWKP9neiPODj16G","tech":"https://chat.whatsapp.com/BnTj2AmzmDjGZ1gQk7v3ym","moda":"https://chat.whatsapp.com/BzsPTpa4QnDGiBM34A5kQM"};
+const NOMES={casa:'Casa',tech:'Tech',moda:'Moda'},LOJAS={shopee:'na Shopee',ml:'no Mercado Livre',amazon:'na Amazon'};
+const LINK=/^https:\/\/(s\.shopee\.com\.br|meli\.la|www\.amazon\.com\.br)\//,PAGINA=24;
+const $=id=>document.getElementById(id),brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const semAcento=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const el=(tag,classe,texto)=>{const e=document.createElement(tag);if(classe)e.className=classe;if(texto!=null)e.textContent=texto;return e};
+let todas=[],mostrar=PAGINA;
+const grupo=()=>{const g=location.hash.slice(1);return NOMES[g]?g:''};
+function cartao(o){
+  const li=el('li'),a=el('a','o');a.href=o.link;a.target='_blank';a.rel='sponsored noopener';
+  const f=el('div','foto'),img=el('img');img.src=o.foto;img.alt='';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.width=img.height=300;img.onerror=()=>img.remove();f.append(img);
+  if(o.baixou)f.append(el('span','selo queda','Baixou '+o.baixou+'%'));else if(o.desconto>=5)f.append(el('span','selo','-'+o.desconto+'%'));
+  const t=el('div','t'),p=el('p','preco');if(o.aPartir)p.append(el('small','','A partir de '));p.append(brl(o.preco));
+  t.append(el('p','nome',o.titulo),p,el('p','visto','Visto em '+o.visto.slice(8,10)+'/'+o.visto.slice(5,7)),el('span','ir','Ver '+(LOJAS[o.loja]||'na loja')));
+  a.append(f,t);li.append(a);return li}
+// Em "Todas", alterna os assuntos para nenhum ficar escondido no fim.
+function alternar(l){const f={casa:[],tech:[],moda:[]};l.forEach(o=>f[o.grupo]&&f[o.grupo].push(o));const r=[];for(let i=0;r.length<l.length&&i<l.length;i++)for(const g in f)if(f[g][i])r.push(f[g][i]);return r}
+function desenhar(){
+  const g=grupo(),b=semAcento($('busca').value.trim()).split(/\s+/).filter(Boolean),ordem=$('ordem').value;
+  document.querySelectorAll('#filtros button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.g===g));
+  $('titulo').textContent=g?'Ofertas de '+NOMES[g]:'Ofertas de hoje';
+  let l=todas.filter(o=>(!g||o.grupo===g)&&b.every(p=>o.busca.includes(p)));
+  if(!g)l=alternar(l);
+  if(ordem==='menor')l.sort((x,y)=>x.preco-y.preco);if(ordem==='maior')l.sort((x,y)=>y.preco-x.preco);
+  if(ordem==='desconto')l.sort((x,y)=>(y.baixou||y.desconto||0)-(x.baixou||x.desconto||0));
+  $('grade').replaceChildren(...l.slice(0,mostrar).map(cartao));$('mais').hidden=l.length<=mostrar;
+  if(todas.length){$('aviso').hidden=!!l.length;$('aviso').textContent='Nada encontrado com essa busca. Tente outra palavra ou veja todas as ofertas.'}
+  const c=$('convite');c.hidden=!todas.length;c.href=g?CONVITES[g]:'../';c.style.setProperty('--c',g?'var(--'+g+')':'var(--moda)');c.querySelector('b').textContent=g?'Receba as ofertas de '+NOMES[g]+' na hora':'Receba as ofertas na hora, por assunto'}
+document.querySelectorAll('#filtros button').forEach(b=>b.onclick=()=>{mostrar=PAGINA;history.replaceState(null,'',b.dataset.g?'#'+b.dataset.g:location.pathname);desenhar()});
+$('busca').oninput=$('ordem').onchange=()=>{mostrar=PAGINA;desenhar()};$('mais').onclick=()=>{mostrar+=PAGINA;desenhar()};addEventListener('hashchange',desenhar);
+desenhar();
+fetch(DADOS).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  todas=(d.ofertas||[]).filter(o=>LINK.test(o.link)&&/^https:\/\//.test(o.foto)&&o.preco>0&&o.visto).map(o=>({...o,busca:semAcento(o.titulo)}));
+  if(!todas.length)throw 0;
+  const q=new Date(d.atualizado);$('sub').textContent='Atualizada em '+q.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+' às '+q.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+'.';desenhar()
+}).catch(()=>{$('sub').textContent='';const a=$('aviso');a.hidden=false;a.replaceChildren('As ofertas não carregaram agora. Tente de novo em alguns minutos ou entre em um dos ',Object.assign(el('a','','grupos do WhatsApp'),{href:'../'}),'.')});
+</script></body></html>
